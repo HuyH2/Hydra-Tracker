@@ -28,4 +28,4 @@ keystore.properties
 # Supabase local state
 supabase/.temp/
 supabase/.branches/
-!apk/HydraTracker-test.apk
+!apk/HydraTracker.apk

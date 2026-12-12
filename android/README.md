@@ -4,7 +4,7 @@ Kotlin + Jetpack Compose. Các lần ghi được lưu bằng **Room** trên má
 
 ## APK có sẵn
 
-`../apk/HydraTracker-test.apk` là bản debug để thử. Bản này trỏ tới Supabase chạy trên máy tính trong mạng LAN lúc build, nên phần Người nhà chỉ chạy khi điện thoại cùng Wi-Fi với máy đó. Phần ghi nước, lịch sử, cài đặt và lời nhắc hằng ngày chạy được ở mọi nơi. Để nộp bản dùng được ở mọi nơi, nối Supabase cloud như bên dưới rồi build lại.
+`../apk/HydraTracker.apk` là bản release (ký bằng khóa debug), đã nối Supabase cloud (project `hydra-tracker`, vùng Singapore), nên phần Người nhà dùng được ở mọi nơi có Internet. Project dùng gói Free: nếu 7 ngày không có ai dùng, Supabase tạm dừng project, khi đó vào dashboard bấm **Restore**.
 
 Lời nhắc từ người nhà: không dùng dịch vụ push. Khi app mở, lời nhắc đến trong vài giây. Khi app đóng, máy tự kiểm tra mỗi 5 phút (Doze có thể giãn ra khoảng 9 phút). Lời nhắc hẹn giờ đến đúng phút nhờ quyền `USE_EXACT_ALARM`.
 
